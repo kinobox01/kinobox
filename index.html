@@ -39,7 +39,7 @@ header img{width:44px;border-radius:11px}header a{margin-left:auto;font-size:16p
 .see h2,.how h2{margin-bottom:28px}
 .how{background:var(--ink);color:#12292a}
 .how .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,72px)}
-.how ol{padding-left:1.3em;margin-top:12px;display:grid;gap:10px}.how li::marker{font-weight:800;color:#b72d10}.how .more{margin-top:14px;color:#3d5557;font-size:16px}
+.how ol{padding-left:1.3em;margin-top:12px;display:grid;gap:10px}.how li::marker{font-weight:800;color:#b72d10}.how .cod{font-size:24px;line-height:1;letter-spacing:.04em;white-space:nowrap}.how .more{margin-top:14px;color:#3d5557;font-size:16px}
 .new{background:var(--up)}.new ul{margin-top:18px;padding-left:1.2em;display:grid;gap:6px}.new p{color:var(--dim);margin-top:14px;max-width:68ch}.new code{overflow-wrap:anywhere;font-size:14px}
 .priv{background:var(--deep)}.priv .txt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(28px,5vw,72px);margin-top:28px}.priv section p,.priv section ul{color:var(--dim);margin-top:8px;font-size:16px}.priv ul{padding-left:1.2em;display:grid;gap:6px}
 footer{padding:32px max(5vw,16px);font-size:15px;color:var(--dim)}footer>*{max-width:1180px;margin:0 auto 10px}
@@ -79,7 +79,7 @@ footer{padding:32px max(5vw,16px);font-size:15px;color:var(--dim)}footer>*{max-w
   <section><h3>Google TV e Fire TV</h3><ol>
     <li>Dallo store della TV installa <strong>Downloader</strong> di AFTVnews.</li>
     <li>Nelle impostazioni della TV consenti a Downloader di installare app sconosciute.</li>
-    <li>In Downloader scrivi l'indirizzo di questa pagina<span id="ind"></span> e scegli <strong>Scarica per Android</strong>.</li></ol>
+<!--codice-->    <li>In Downloader scrivi il codice <strong class="cod">7826028</strong>, poi tocca <strong>Installa</strong> a fine download. Il codice porta sempre all'ultima versione.</li><!--/codice--></ol>
     <p class="more">I Fire TV con sistema Vega OS, come Fire TV Stick 4K Select, non possono installare KinoBox.</p></section>
   <section><h3>Aggiornamenti</h3><p class="more">Installa la nuova versione sopra quella che hai: liste, profili e preferiti restano. Non disinstallare KinoBox prima di aggiornare.</p></section>
   <section><h3>iPhone, TV LG e Samsung</h3><p class="more">Per ora KinoBox esiste solo per Android, Google TV e Fire TV.</p></section>
@@ -90,7 +90,7 @@ footer{padding:32px max(5vw,16px);font-size:15px;color:var(--dim)}footer>*{max-w
 <script>
 {
 const $ = i => document.getElementById(i);
-if (location.hostname.endsWith('.github.io')) $('ind').textContent = ', ' + location.host + '/kinobox,';
+if ($('ind') && location.hostname.endsWith('.github.io')) $('ind').textContent = ', ' + location.host + '/kinobox,';
 // L'indirizzo dice già di chi è la pagina: account.github.io/kinobox
 const who = /^([a-z0-9-]+)\.github\.io$/i.exec(location.hostname)?.[1], repo = `${who}/kinobox`;
 // Finché l'elenco delle versioni non risponde, il pulsante porta alla pagina dell'ultima.
