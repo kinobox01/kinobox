@@ -34,6 +34,7 @@ Le stesse sezioni si adattano allo schermo piccolo. Con un account facoltativo r
 - Tutto raggiungibile con il telecomando
 - TV collegata dal telefono con un codice QR, senza scrivere la password
 - Obiettivi di visione per ogni profilo e trailer dei titoli
+- Film ed episodi da scaricare e guardare senza connessione
 - Sottotitoli con dimensione e colori a scelta
 - Promemoria per i programmi e avvisi per le nuove puntate
 - Interfaccia in italiano, inglese e francese
@@ -57,6 +58,6 @@ I Fire TV con sistema Vega OS, come Fire TV Stick 4K Select, non possono install
 
 ## Privacy e contatti
 
-Non ci sono statistiche d'uso né tracciamento. I dettagli sono nell'[informativa privacy](https://kinobox01.github.io/kinobox/privacy.html). Per domande scrivi a kinobox01@gmail.com.
+KinoBox non traccia chi la usa. Conta solo i dispositivi attivi, in forma anonima, e il conteggio si può spegnere. I dettagli sono nell'[informativa privacy](PRIVACY.md). Per domande scrivi a kinobox01@gmail.com.
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
