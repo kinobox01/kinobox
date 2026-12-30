@@ -1,1 +1,62 @@
-# kinobox
+![KinoBox su una TV e su un telefono](kinobox-copertina.jpg)
+
+# KinoBox
+
+KinoBox è un lettore per le liste IPTV che hai già, in formato M3U o Xtream. Riunisce diretta, guida TV, film e serie su telefono, tablet e TV Android. È gratuito e senza pubblicità.
+
+**[Scarica l'ultima versione per Android](https://github.com/kinobox01/kinobox/releases/latest/download/KinoBox.apk)** · [Sito e istruzioni](https://kinobox01.github.io/kinobox/) · [Novità delle versioni](https://github.com/kinobox01/kinobox/releases)
+
+> KinoBox non contiene canali, film o abbonamenti e non ne vende. Riproduce solo le liste aggiunte da chi la usa, che deve avere il diritto di guardarne i contenuti.
+
+## Guida TV
+
+Vedi cosa è in onda e cosa viene dopo su ogni canale, scorrendo nel tempo.
+
+![Guida TV con i programmi di ogni canale](kinobox-guida.jpg)
+
+## Film e serie
+
+Trovi le categorie della tua lista, con trame, attori e filmografie. KinoBox ricorda dove eri rimasto, segna i titoli già visti e ti avvisa quando esce una nuova puntata delle serie preferite.
+
+![Film divisi per categoria](kinobox-film.jpg)
+
+## Anche sul telefono
+
+Le stesse sezioni si adattano allo schermo piccolo. Con un account facoltativo ritrovi liste, preferiti e punti di visione sugli altri dispositivi: i dati vengono cifrati prima di lasciare il tuo.
+
+![La home, una serie e la guida TV sul telefono](kinobox-telefono.jpg)
+
+*Canali e titoli nelle immagini sono inventati.*
+
+## Cosa offre
+
+- Profili separati, ognuno con preferiti, PIN e lista propri
+- Tutto raggiungibile con il telecomando
+- TV collegata dal telefono con un codice QR, senza scrivere la password
+- Obiettivi di visione per ogni profilo e trailer dei titoli
+- Sottotitoli con dimensione e colori a scelta
+- Promemoria per i programmi e avvisi per le nuove puntate
+- Interfaccia in italiano, inglese e francese
+- Aggiornamenti proposti direttamente dall'app
+
+## Come si installa
+
+**Telefono e tablet** (Android 7 o successivo)
+
+1. Scarica [KinoBox.apk](https://github.com/kinobox01/kinobox/releases/latest/download/KinoBox.apk) e aprilo.
+2. Se Android lo chiede, consenti al browser di installare app da questa origine.
+3. Tocca **Installa**, apri KinoBox e aggiungi la tua lista.
+
+**Google TV e Fire TV**
+
+1. Dallo store della TV installa **Downloader** di AFTVnews.
+2. Nelle impostazioni della TV consenti a Downloader di installare app sconosciute.
+3. In Downloader scrivi il codice **7826028**.
+
+I Fire TV con sistema Vega OS, come Fire TV Stick 4K Select, non possono installare KinoBox.
+
+## Privacy e contatti
+
+Non ci sono statistiche d'uso né tracciamento. I dettagli sono nell'[informativa privacy](https://kinobox01.github.io/kinobox/privacy.html). Per domande scrivi a kinobox01@gmail.com.
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
