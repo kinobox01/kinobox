@@ -7,7 +7,7 @@ KinoBox è un lettore per le liste IPTV che hai già, in formato M3U o Xtream. R
 ## Scarica
 
 - **[Scarica per Android, Google TV e Fire TV](https://github.com/kinobox01/kinobox/releases/latest/download/KinoBox.apk)**
-- **[Scarica per Windows 10 e 11](https://kinobox01.github.io/kinobox/)**: si apre il sito, tocca il pulsante **Windows**
+- **[Scarica per Windows 10 e 11](https://kinobox01.github.io/kinobox/)**: si apre il sito, tocca **Scarica per Windows**
 
 [Come si installa](#come-si-installa) · [Sito](https://kinobox01.github.io/kinobox/) · [Novità delle versioni](https://github.com/kinobox01/kinobox/releases)
 
@@ -63,7 +63,7 @@ I Fire TV con sistema Vega OS, come Fire TV Stick 4K Select, non possono install
 
 **Windows** (10 e 11, 64 bit)
 
-1. Apri il [sito di KinoBox](https://kinobox01.github.io/kinobox/), tocca **Windows** e apri il file scaricato.
+1. Apri il [sito di KinoBox](https://kinobox01.github.io/kinobox/), tocca **Scarica per Windows** e apri il file scaricato.
 2. Se compare l'avviso di Windows, scegli **Ulteriori informazioni** e poi **Esegui comunque**. Compare perché KinoBox non ha una firma a pagamento.
 
 ## Privacy e contatti
