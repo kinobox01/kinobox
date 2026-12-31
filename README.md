@@ -2,9 +2,14 @@
 
 # KinoBox
 
-KinoBox è un lettore per le liste IPTV che hai già, in formato M3U o Xtream. Riunisce diretta, guida TV, film e serie su telefono, tablet e TV Android. È gratuito e senza pubblicità.
+KinoBox è un lettore per le liste IPTV che hai già, in formato M3U o Xtream. Riunisce diretta, guida TV, film e serie su telefono, tablet e TV Android e su computer Windows. È gratuito e senza pubblicità.
 
-**[Scarica l'ultima versione per Android](https://github.com/kinobox01/kinobox/releases/latest/download/KinoBox.apk)** · [Sito e istruzioni](https://kinobox01.github.io/kinobox/) · [Novità delle versioni](https://github.com/kinobox01/kinobox/releases)
+## Scarica
+
+- **[Scarica per Android, Google TV e Fire TV](https://github.com/kinobox01/kinobox/releases/latest/download/KinoBox.apk)**
+- **[Scarica per Windows 10 e 11](https://kinobox01.github.io/kinobox/)**: si apre il sito, tocca il pulsante **Windows**
+
+[Come si installa](#come-si-installa) · [Sito](https://kinobox01.github.io/kinobox/) · [Novità delle versioni](https://github.com/kinobox01/kinobox/releases)
 
 > KinoBox non contiene canali, film o abbonamenti e non ne vende. Riproduce solo le liste aggiunte da chi la usa, che deve avere il diritto di guardarne i contenuti.
 
@@ -55,6 +60,11 @@ Le stesse sezioni si adattano allo schermo piccolo. Con un account facoltativo r
 3. In Downloader scrivi il codice **7826028**.
 
 I Fire TV con sistema Vega OS, come Fire TV Stick 4K Select, non possono installare KinoBox.
+
+**Windows** (10 e 11, 64 bit)
+
+1. Apri il [sito di KinoBox](https://kinobox01.github.io/kinobox/), tocca **Windows** e apri il file scaricato.
+2. Se compare l'avviso di Windows, scegli **Ulteriori informazioni** e poi **Esegui comunque**. Compare perché KinoBox non ha una firma a pagamento.
 
 ## Privacy e contatti
 

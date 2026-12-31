@@ -12,7 +12,7 @@ KinoBox è curata da Manuel Bellotti. Per qualsiasi richiesta scrivi a kinobox01
 
 Liste, credenziali del fornitore, profili, preferiti e punti di visione sono salvati nell'app. Senza account non arrivano a noi.
 
-La fotocamera si usa solo se scegli di inquadrare il codice di una TV. Le immagini restano sul telefono e non vengono salvate.
+La fotocamera si usa solo se scegli di inquadrare il codice di una TV. Le immagini restano sul dispositivo e non vengono salvate.
 
 I film e gli episodi che scarichi, presi direttamente dal fornitore della tua lista, restano nello spazio privato dell'app: non si sincronizzano e spariscono se la disinstalli.
 
@@ -39,7 +39,7 @@ Non partono identificativi, account, liste o titoli. Google, che ospita i contat
 
 ## Richieste e segnalazioni
 
-Se hai un account puoi mandarci una richiesta o segnalare un problema. Riceviamo il testo, le foto che alleghi, la tua email, il codice dell'account, la versione dell'app, il modello del dispositivo con la versione di Android, la lingua e la data.
+Se hai un account puoi mandarci una richiesta o segnalare un problema. Riceviamo il testo, le foto che alleghi, la tua email, il codice dell'account, la versione dell'app, il sistema del dispositivo (su Android anche versione e modello), la lingua e la data.
 
 A differenza dei dati sincronizzati, le richieste non sono cifrate sul dispositivo: le leggono solo chi le ha scritte e chi cura KinoBox. Restano su Firebase finché tu o noi le eliminiamo, e si cancellano insieme all'account.
 
