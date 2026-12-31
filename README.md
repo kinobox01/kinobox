@@ -61,3 +61,7 @@ I Fire TV con sistema Vega OS, come Fire TV Stick 4K Select, non possono install
 KinoBox non traccia chi la usa. Conta solo i dispositivi attivi, in forma anonima, e il conteggio si può spegnere. I dettagli sono nell'[informativa privacy](PRIVACY.md). Per domande scrivi a kinobox01@gmail.com.
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+## Copyright
+
+© 2026 KinoBox. Tutti i diritti riservati. È vietato copiare, modificare o ridistribuire l'app senza permesso. I componenti di terze parti restano soggetti alle loro licenze.
