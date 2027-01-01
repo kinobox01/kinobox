@@ -2,12 +2,13 @@
 
 # KinoBox
 
-KinoBox è un lettore IPTV per telefoni, tablet e TV Android e per computer Windows. Riunisce canali in diretta, guida TV, film e serie delle liste M3U e Xtream in un'unica applicazione, gratuita e senza pubblicità.
+KinoBox è un lettore IPTV per telefoni, tablet e TV Android, per TV Samsung e per computer Windows. Riunisce canali in diretta, guida TV, film e serie delle liste M3U e Xtream in un'unica applicazione, gratuita e senza pubblicità.
 
 ## Download
 
 - **[Scarica per Android, Google TV e Fire TV](https://github.com/kinobox01/kinobox/releases/latest/download/KinoBox.apk)**
 - **[Scarica per Windows 10 e 11](https://kinobox01.github.io/kinobox/)**, dal sito ufficiale
+- **[Scarica per TV Samsung dal 2020](https://kinobox01.github.io/kinobox/)**, dal sito ufficiale
 
 [Installazione](#installazione) · [Sito](https://kinobox01.github.io/kinobox/) · [Note di versione](https://github.com/kinobox01/kinobox/releases)
 
@@ -42,13 +43,13 @@ L'interfaccia si adatta a TV, tablet, telefoni e computer. Con un account facolt
 ### Altre funzioni
 
 - Profili separati, con lista, preferiti e PIN propri
-- Controllo completo dal telecomando su Google TV e Fire TV
+- Controllo completo dal telecomando sulle TV
 - Collegamento della TV dal telefono tramite codice QR
-- Download di film ed episodi per la visione senza connessione
+- Download di film ed episodi per la visione senza connessione, su Android e Windows
 - Sottotitoli con dimensione e colori regolabili
 - Obiettivi di visione per ogni profilo
 - Interfaccia in italiano, inglese e francese
-- Segnalazione degli aggiornamenti all'interno dell'applicazione
+- Segnalazione degli aggiornamenti all'interno dell'applicazione, su Android e Windows
 
 ## Installazione
 
@@ -70,6 +71,14 @@ I Fire TV con sistema Vega OS, come Fire TV Stick 4K Select, non possono install
 
 1. Apri il [sito di KinoBox](https://kinobox01.github.io/kinobox/), tocca **Scarica per Windows** e apri il file scaricato.
 2. Se compare l'avviso di Windows, scegli **Ulteriori informazioni** e poi **Esegui comunque**. L'avviso compare perché il programma non ha un certificato di firma a pagamento.
+
+**TV Samsung** (dal 2020, Tizen 5.5 o successivo)
+
+L'installazione è manuale e richiede un telefono Android collegato allo stesso Wi-Fi della TV. I passaggi completi sono sul [sito di KinoBox](https://kinobox01.github.io/kinobox/), nella sezione **Installazione**.
+
+- Si usa [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung/releases), un programma gratuito di terze parti, non di Samsung né di KinoBox. Richiede l'accesso con un account Samsung, per cui è consigliabile crearne uno dedicato.
+- Gli aggiornamenti non sono automatici: ogni nuova versione si installa allo stesso modo.
+- I trailer si aprono sul telefono con un codice QR. Download e ricerca vocale non sono disponibili.
 
 ## Privacy e contatti
 
