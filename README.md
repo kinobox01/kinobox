@@ -74,10 +74,36 @@ I Fire TV con sistema Vega OS, come Fire TV Stick 4K Select, non possono install
 
 **TV Samsung** (dal 2020, Tizen 5.5 o successivo)
 
-L'installazione è manuale e richiede un telefono Android collegato allo stesso Wi-Fi della TV. I passaggi completi sono sul [sito di KinoBox](https://kinobox01.github.io/kinobox/), nella sezione **Installazione**.
+L'installazione è manuale: servono un telefono Android e un account Samsung.
 
-- Si usa [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung/releases), un programma gratuito di terze parti, non di Samsung né di KinoBox. Richiede l'accesso con un account Samsung, per cui è consigliabile crearne uno dedicato.
-- Gli aggiornamenti non sono automatici: ogni nuova versione si installa allo stesso modo.
+*Sul telefono*
+
+1. Collega il telefono allo stesso Wi-Fi della TV e disattiva l'eventuale VPN.
+2. Apri il [sito di KinoBox](https://kinobox01.github.io/kinobox/), tocca **Scarica per TV Samsung** e conserva il file scaricato.
+3. Installa [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung/releases): nella versione indicata come Latest serve il file che termina con **-android.apk**.
+4. Nelle impostazioni Wi-Fi apri i dettagli della rete e annota l'**indirizzo IP** del telefono, simile a 192.168.1.20. Serve nel passaggio sulla TV.
+
+*Sulla TV*
+
+1. Premi il tasto **Home** (la casetta) sul telecomando.
+2. Nella barra in basso spostati su **App**, l'icona con quattro quadratini, e premi **OK**.
+3. Si apre la pagina con le app installate e quelle consigliate. Resta lì, senza aprire la ricerca né un'app, e digita **1 2 3 4 5** sul telecomando.
+4. Compare una finestra con **Developer Mode**: scegli **On**, scrivi l'indirizzo IP del telefono e conferma con **OK**.
+5. Tieni premuto il tasto di accensione finché la TV si riavvia.
+
+Mentre digiti i numeri di solito non si vede nulla: è normale. Se il telecomando non ha i numeri, premi il tasto **123** e usa la tastiera che appare sullo schermo.
+
+*Installazione dal telefono*
+
+1. Apri Apps2Samsung sul telefono e scegli la TV.
+2. Nell'elenco delle app scegli **Custom WGT / TPK**, in fondo, e seleziona il file `KinoBox-Samsung.wgt`.
+3. Avvia l'installazione e accedi con email e password di un account Samsung. L'accesso con Google non funziona.
+4. Al termine KinoBox compare tra le app della TV.
+
+*Da sapere*
+
+- Apps2Samsung è un programma gratuito di terze parti, non di Samsung né di KinoBox. L'account Samsung serve a firmare l'app per quella TV: è consigliabile crearne uno dedicato.
+- Gli aggiornamenti non sono automatici: per ogni nuova versione si scarica il nuovo file e si ripete l'installazione dal telefono.
 - I trailer si aprono sul telefono con un codice QR. Download e ricerca vocale non sono disponibili.
 
 ## Privacy e contatti
