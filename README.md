@@ -2,50 +2,55 @@
 
 # KinoBox
 
-KinoBox è un lettore per le liste IPTV che hai già, in formato M3U o Xtream. Riunisce diretta, guida TV, film e serie su telefono, tablet e TV Android e su computer Windows. È gratuito e senza pubblicità.
+KinoBox è un lettore IPTV per telefoni, tablet e TV Android e per computer Windows. Riunisce canali in diretta, guida TV, film e serie delle liste M3U e Xtream in un'unica applicazione, gratuita e senza pubblicità.
 
-## Scarica
+## Download
 
 - **[Scarica per Android, Google TV e Fire TV](https://github.com/kinobox01/kinobox/releases/latest/download/KinoBox.apk)**
-- **[Scarica per Windows 10 e 11](https://kinobox01.github.io/kinobox/)**: si apre il sito, tocca **Scarica per Windows**
+- **[Scarica per Windows 10 e 11](https://kinobox01.github.io/kinobox/)**, dal sito ufficiale
 
-[Come si installa](#come-si-installa) · [Sito](https://kinobox01.github.io/kinobox/) · [Novità delle versioni](https://github.com/kinobox01/kinobox/releases)
+[Installazione](#installazione) · [Sito](https://kinobox01.github.io/kinobox/) · [Note di versione](https://github.com/kinobox01/kinobox/releases)
 
-> KinoBox non contiene canali, film o abbonamenti e non ne vende. Riproduce solo le liste aggiunte da chi la usa, che deve avere il diritto di guardarne i contenuti.
+> KinoBox non fornisce né vende canali, film o abbonamenti. L'utente è responsabile delle liste che aggiunge e deve avere il diritto di accedere ai relativi contenuti.
 
-## Guida TV
+## Funzioni principali
 
-Vedi cosa è in onda e cosa viene dopo su ogni canale, scorrendo nel tempo.
+### Guida TV
+
+La guida mostra i programmi in onda e quelli successivi per ogni canale, con promemoria per quelli da non perdere.
 
 ![Guida TV con i programmi di ogni canale](kinobox-guida.jpg)
 
-## Film e serie
+### Film e serie
 
-Trovi le categorie della tua lista, con trame, attori e filmografie. KinoBox ricorda dove eri rimasto, segna i titoli già visti e ti avvisa quando esce una nuova puntata delle serie preferite.
+Il catalogo segue le categorie della lista e aggiunge trame, attori, filmografie, trailer e titoli simili. La visione riprende dal punto in cui era stata interrotta.
 
 ![Film divisi per categoria](kinobox-film.jpg)
 
-## Anche sul telefono
+### Notifiche sulle serie TV
 
-Le stesse sezioni si adattano allo schermo piccolo. Con un account facoltativo ritrovi liste, preferiti e punti di visione sugli altri dispositivi: i dati vengono cifrati prima di lasciare il tuo.
+KinoBox segnala le nuove puntate delle serie preferite quando compaiono nella lista. Su telefoni e tablet Android la notifica arriva anche ad applicazione chiusa, con la frequenza di controllo scelta nelle opzioni. Su TV e computer l'avviso compare all'apertura.
+
+### Sincronizzazione tra dispositivi
+
+L'interfaccia si adatta a TV, tablet, telefoni e computer. Con un account facoltativo, liste, preferiti e punti di visione si sincronizzano tra i dispositivi. I dati vengono cifrati prima dell'invio.
 
 ![La home, una serie e la guida TV sul telefono](kinobox-telefono.jpg)
 
-*Canali e titoli nelle immagini sono inventati.*
+*Canali e titoli mostrati nelle immagini sono di fantasia.*
 
-## Cosa offre
+### Altre funzioni
 
-- Profili separati, ognuno con preferiti, PIN e lista propri
-- Tutto raggiungibile con il telecomando
-- TV collegata dal telefono con un codice QR, senza scrivere la password
-- Obiettivi di visione per ogni profilo e trailer dei titoli
-- Film ed episodi da scaricare e guardare senza connessione
-- Sottotitoli con dimensione e colori a scelta
-- Promemoria per i programmi e avvisi per le nuove puntate
+- Profili separati, con lista, preferiti e PIN propri
+- Controllo completo dal telecomando su Google TV e Fire TV
+- Collegamento della TV dal telefono tramite codice QR
+- Download di film ed episodi per la visione senza connessione
+- Sottotitoli con dimensione e colori regolabili
+- Obiettivi di visione per ogni profilo
 - Interfaccia in italiano, inglese e francese
-- Aggiornamenti proposti direttamente dall'app
+- Segnalazione degli aggiornamenti all'interno dell'applicazione
 
-## Come si installa
+## Installazione
 
 **Telefono e tablet** (Android 7 o successivo)
 
@@ -64,11 +69,13 @@ I Fire TV con sistema Vega OS, come Fire TV Stick 4K Select, non possono install
 **Windows** (10 e 11, 64 bit)
 
 1. Apri il [sito di KinoBox](https://kinobox01.github.io/kinobox/), tocca **Scarica per Windows** e apri il file scaricato.
-2. Se compare l'avviso di Windows, scegli **Ulteriori informazioni** e poi **Esegui comunque**. Compare perché KinoBox non ha una firma a pagamento.
+2. Se compare l'avviso di Windows, scegli **Ulteriori informazioni** e poi **Esegui comunque**. L'avviso compare perché il programma non ha un certificato di firma a pagamento.
 
 ## Privacy e contatti
 
-KinoBox non traccia chi la usa. Conta solo i dispositivi attivi, in forma anonima, e il conteggio si può spegnere. I dettagli sono nell'[informativa privacy](PRIVACY.md). Per domande scrivi a kinobox01@gmail.com.
+KinoBox non traccia gli utenti. Rileva soltanto il numero di dispositivi attivi, in forma anonima, e la rilevazione si può disattivare nelle opzioni. Per i dettagli è disponibile l'[informativa sulla privacy](PRIVACY.md).
+
+Contatti: kinobox01@gmail.com
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
 
