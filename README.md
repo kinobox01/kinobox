@@ -30,7 +30,7 @@ Il catalogo segue le categorie della lista e aggiunge trame, attori, filmografie
 
 ### Notifiche sulle serie TV
 
-KinoBox segnala le nuove puntate delle serie preferite quando compaiono nella lista. Su telefoni e tablet Android la notifica arriva anche ad applicazione chiusa, con la frequenza di controllo scelta nelle opzioni. Su TV e computer l'avviso compare all'apertura.
+KinoBox segnala le nuove puntate delle serie preferite quando compaiono nella lista. Su telefoni e tablet Android la notifica arriva anche ad applicazione chiusa: con le liste Xtream il controllo avviene ogni 2 ore circa, oppure ogni 12 per le serie ferme da più di un mese. Su computer avviene finché KinoBox è aperta, anche ridotta a icona. Sulle TV l'avviso compare all'apertura.
 
 ### Sincronizzazione tra dispositivi
 

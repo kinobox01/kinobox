@@ -57,7 +57,9 @@ Come ogni sito, questi servizi vedono il tuo indirizzo IP:
 - YouTube, di Google, solo se tocchi Trailer: il video arriva da lì, anche quando si guarda dentro KinoBox, e valgono le [regole di Google](https://policies.google.com/privacy?hl=it);
 - GitHub, che ospita il sito, i download e il controllo degli aggiornamenti.
 
-Su Android KinoBox contatta il fornitore della tua lista anche quando è chiusa, per aggiornare la lista e cercare nuove puntate delle serie preferite. Il controllo avviene sul dispositivo: gli avvisi non passano da noi. La frequenza si sceglie nell'app, nella sezione Liste.
+Su Android KinoBox contatta il fornitore della tua lista anche quando è chiusa, per aggiornare la lista con la frequenza scelta nella sezione Liste. Su telefoni e tablet cerca anche le nuove puntate delle serie preferite: con le liste Xtream ogni 2 ore circa, oppure ogni 12 per le serie ferme da più di un mese. Su computer le cerca finché è aperta, anche ridotta a icona.
+
+Il controllo avviene sul dispositivo: gli avvisi non passano da noi e si spengono in **Opzioni**, poi **Notifiche**. Se lo consenti, Android non applica a KinoBox il risparmio energetico, così i controlli restano in orario.
 
 ## Per quanto tempo, e i tuoi diritti
 
